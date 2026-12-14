@@ -30,7 +30,7 @@
 
 Pick one. All of them install per user (no administrator prompt) and make altab start with Windows.
 
-**winget** (available as soon as the [package request](https://github.com/microsoft/winget-pkgs/pull/450379) is approved)
+**winget**
 
 ```powershell
 winget install marquesfelip.altab
@@ -122,7 +122,7 @@ cargo test
 The installer is built with [Inno Setup 6](https://jrsoftware.org/isinfo.php):
 
 ```powershell
-ISCC.exe /DAppVersion=0.1.0 installer\altab.iss   # dist\altab-setup.exe
+ISCC.exe /DAppVersion=0.2.0 installer\altab.iss   # dist\altab-setup.exe
 ```
 
 Debug flags: `altab.exe --show` (open the switcher), `--options` (open Options), `--query <text>` (prefill the search), `--accept-injected` (process synthetic key events, for automated tests).
