@@ -30,7 +30,7 @@
 
 Escolha uma opção. Todas instalam por usuário (sem pedir administrador) e configuram o altab para iniciar com o Windows.
 
-**winget** (disponível assim que o [pedido do pacote](https://github.com/microsoft/winget-pkgs/pull/450379) for aprovado)
+**winget**
 
 ```powershell
 winget install marquesfelip.altab
@@ -122,7 +122,7 @@ cargo test
 O instalador é gerado com o [Inno Setup 6](https://jrsoftware.org/isinfo.php):
 
 ```powershell
-ISCC.exe /DAppVersion=0.1.0 installer\altab.iss   # dist\altab-setup.exe
+ISCC.exe /DAppVersion=0.2.0 installer\altab.iss   # dist\altab-setup.exe
 ```
 
 Flags de depuração: `altab.exe --show` (abre o seletor), `--options` (abre as Opções), `--query <texto>` (preenche a pesquisa), `--accept-injected` (processa teclas sintéticas, para testes automatizados).
